@@ -24,7 +24,6 @@ import           Data.Text                   (Text)
 import qualified Data.Text                   as T
 import qualified Data.Text.Encoding          as E
 import           Data.Time                   (getCurrentTime)
-import           Data.Typeable               (Typeable)
 import           Data.Void                   (Void)
 import           Data.XML.Types              (Content (ContentText), Event (EventBeginElement, EventContent))
 import           Network.HTTP.Client         (Manager,
@@ -166,7 +165,7 @@ data SESException = SESException
     , seMessage   :: !Text
     , seRequestId :: !Text
     }
-    deriving (Show, Typeable)
+    deriving (Show)
 instance Exception SESException
 
 usEast1 :: Text
